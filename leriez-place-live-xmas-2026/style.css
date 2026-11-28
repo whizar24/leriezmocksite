@@ -62,27 +62,82 @@ body.leriez-live-xmas-2026 .btn-outline {
   background: #faf6f0 !important;
 }
 
+body.leriez-live-xmas-2026 .circle-shortcuts {
+  padding: 36px 0;
+  background: radial-gradient(ellipse at center, rgba(201, 163, 94, 0.08), transparent 70%);
+}
+
+body.leriez-live-xmas-2026 .circle-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 auto 22px;
+  max-width: 720px;
+  padding: 0 20px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6e1423;
+}
+
+body.leriez-live-xmas-2026 .circle-eyebrow::before,
+body.leriez-live-xmas-2026 .circle-eyebrow::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  max-width: 140px;
+  background: rgba(201, 163, 94, 0.45);
+}
+
 body.leriez-live-xmas-2026 .circle-icon,
 body.leriez-live-xmas-2026 .circle-link .circle-icon,
 body.leriez-live-xmas-2026 .circle-link:nth-child(n) .circle-icon {
-  border: 2px solid #faf6f0 !important;
-  box-shadow:
-    0 0 0 1.5px #c9a35e,
-    0 0 0 4px rgba(250, 246, 240, 0.96),
-    0 0 0 5.5px rgba(201, 163, 94, 0.55),
-    0 8px 18px rgba(110, 20, 35, 0.1) !important;
+  position: relative;
+  overflow: visible !important;
+  border: 1.5px solid #c9a35e !important;
+  box-shadow: 0 0 0 3px rgba(201, 163, 94, 0.16), 0 8px 18px rgba(110, 20, 35, 0.1) !important;
+}
+
+body.leriez-live-xmas-2026 .circle-icon img {
+  border-radius: 50%;
+}
+
+body.leriez-live-xmas-2026 .circle-bow {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  z-index: 2;
+  width: 22px;
+  height: 13px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px rgba(32, 7, 13, 0.28));
 }
 
 body.leriez-live-xmas-2026 .circle-link:hover .circle-icon {
-  box-shadow:
-    0 0 0 1.5px #c9a35e,
-    0 0 0 4px #faf6f0,
-    0 0 0 6px rgba(201, 163, 94, 0.85),
-    0 0 18px rgba(201, 163, 94, 0.45) !important;
+  box-shadow: 0 0 0 3px rgba(201, 163, 94, 0.32), 0 0 16px rgba(201, 163, 94, 0.4) !important;
+}
+
+body.leriez-live-xmas-2026 .hero-trust-chip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 8px 12px;
+  white-space: normal;
+  line-height: 1.35;
+  overflow: hidden;
 }
 
 body.leriez-live-xmas-2026 .hero-trust-chip strong {
   color: var(--xmas-gold);
+  flex: 0 0 auto;
 }
 
 body.leriez-live-xmas-2026 .membership-card,
@@ -160,31 +215,115 @@ body.leriez-live-xmas-2026 .hero-badge {
 body.leriez-live-xmas-2026 .hero-main {
   position: relative;
   overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(280px, 0.42fr) 1fr;
+  align-items: stretch;
+  height: auto !important;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: auto;
+}
+
+body.leriez-live-xmas-2026 .hero-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  mask-image: linear-gradient(90deg, #000 0%, #000 35%, transparent 62%);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 35%, transparent 62%);
+}
+
+body.leriez-live-xmas-2026 .hero-content {
+  grid-column: 1;
+  grid-row: 1;
+  position: relative;
+  z-index: 5;
+  max-width: none;
+  max-height: none;
+  padding: 28px 24px 24px 28px;
+  box-sizing: border-box;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body.leriez-live-xmas-2026 .hero-photo {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  position: relative;
+  inset: auto;
+  min-height: 480px;
+  aspect-ratio: 16 / 9;
+  background: #22070d;
+}
+
+body.leriez-live-xmas-2026 .hero-main > .xmas-gold-dust,
+body.leriez-live-xmas-2026 .xmas-fairy-lights {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  z-index: 3;
+}
+
+body.leriez-live-xmas-2026 .xmas-fairy-lights {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 4;
+}
+
+body.leriez-live-xmas-2026 .xmas-fairy-lights .xmas-bulbs circle:nth-child(odd) {
+  animation: xmas-twinkle 2.6s ease-in-out infinite;
+}
+
+body.leriez-live-xmas-2026 .xmas-fairy-lights .xmas-bulbs circle:nth-child(even) {
+  animation: xmas-twinkle 2.6s ease-in-out 1.3s infinite;
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
 }
 
 body.leriez-live-xmas-2026 .hero-photo::after,
 body.leriez-live-xmas-2026 .hero-photo.is-dark-slide::after {
+  display: block;
   background: linear-gradient(
     95deg,
-    #22070d 0%,
-    #380d17 44%,
-    rgba(56, 13, 23, 0.35) 68%,
-    transparent 100%
+    rgba(32, 7, 13, 0.64) 0%,
+    rgba(48, 11, 20, 0.4) 36%,
+    rgba(48, 11, 20, 0.14) 58%,
+    transparent 82%
   ) !important;
 }
 
 body.leriez-live-xmas-2026 .hero-photo img,
 body.leriez-live-xmas-2026 .hero-slide img {
-  object-position: 72% center !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #22070d;
+  transform: none !important;
 }
 
-body.leriez-live-xmas-2026 .hero-content {
-  position: relative;
-  z-index: 5;
-  max-width: min(400px, 92%);
-  max-height: 100%;
-  padding: 20px 24px;
-  box-sizing: border-box;
+body.leriez-live-xmas-2026 .hero-slide {
+  opacity: 0;
+  transform: none;
+  transition: opacity 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.leriez-live-xmas-2026 .hero-slide.is-active {
+  opacity: 1;
+  transform: none;
+}
+
+body.leriez-live-xmas-2026 .hero-slide.is-active img {
+  animation: none;
 }
 
 body.leriez-live-xmas-2026 .hero-content::before {
@@ -255,50 +394,114 @@ body.leriez-live-xmas-2026 .hero-actions {
 }
 
 body.leriez-live-xmas-2026 .hero-actions .btn,
-body.leriez-live-xmas-2026 .hero-wig-tag .btn {
+body.leriez-live-xmas-2026 .hero-look-card .btn {
   padding: 10px 16px;
   font-size: 0.7rem;
 }
 
-body.leriez-live-xmas-2026 .hero-wig-tag {
+body.leriez-live-xmas-2026 .hero-look-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+
+body.leriez-live-xmas-2026 .hero-look-pills button {
+  position: relative;
+  min-width: 42px;
+  height: 28px;
+  padding: 0 10px 3px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 163, 94, 0.45);
+  background: rgba(26, 8, 13, 0.35);
+  color: #f5e1b5;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+body.leriez-live-xmas-2026 .hero-look-pills button[aria-selected="true"] {
+  background: rgba(201, 163, 94, 0.18);
+  border-color: #c9a35e;
+  color: #f8e9c8;
+}
+
+body.leriez-live-xmas-2026 .hero-look-pills button::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 4px;
+  height: 2px;
+  border-radius: 99px;
+  background: #c9a35e;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+body.leriez-live-xmas-2026 .hero-look-pills button.is-running::after {
+  animation: xmas-pill-progress 6s linear forwards;
+}
+
+@keyframes xmas-pill-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+body.leriez-live-xmas-2026 .hero-look-card {
   margin: 0 0 10px;
   max-width: 34ch;
-  padding: 10px 12px 12px;
+  padding: 12px 14px 14px;
   border-radius: 16px;
-  border: 1px solid rgba(201, 163, 94, 0.38);
-  background: rgba(34, 7, 13, 0.42);
+  border: 1px solid rgba(201, 163, 94, 0.35);
+  background: rgba(28, 6, 12, 0.48);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
-body.leriez-live-xmas-2026 .hero-wig-tag__kicker {
-  margin: 0 0 2px;
+body.leriez-live-xmas-2026 .hero-look-card__kicker {
+  margin: 0 0 4px;
   font-size: 0.58rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #f5e1b5 !important;
 }
 
-body.leriez-live-xmas-2026 .hero-wig-tag__name {
+body.leriez-live-xmas-2026 .hero-look-card__title {
   margin: 0 0 4px;
   max-width: none;
-  font-size: 0.82rem !important;
+  font-size: 0.9rem !important;
   font-weight: 600;
   line-height: 1.3;
   color: #faf6f0 !important;
 }
 
-body.leriez-live-xmas-2026 .hero-wig-tag__meta {
-  margin: 0 0 8px;
+body.leriez-live-xmas-2026 .hero-look-card__spec {
+  margin: 0 0 6px;
   max-width: none;
   font-size: 0.72rem !important;
   color: rgba(250, 246, 240, 0.82) !important;
 }
 
-body.leriez-live-xmas-2026 .hero-wig-tag__actions {
+body.leriez-live-xmas-2026 .hero-look-card__price {
+  margin: 0 0 10px;
+  max-width: none;
+  font-size: 0.92rem !important;
+  font-weight: 700;
+  color: #f5e1b5 !important;
+}
+
+body.leriez-live-xmas-2026 .hero-look-card__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+body.leriez-live-xmas-2026 .book-look-summary {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  color: var(--text);
 }
 
 body.leriez-live-xmas-2026 .hero-main .btn-outline,
@@ -320,7 +523,7 @@ body.leriez-live-xmas-2026 .hero-main:has(.hero-photo.is-dark-slide) .btn-outlin
 
 body.leriez-live-xmas-2026 .xmas-beam,
 body.leriez-live-xmas-2026 .hero-actions .btn-primary,
-body.leriez-live-xmas-2026 .hero-wig-tag .btn-primary,
+body.leriez-live-xmas-2026 .hero-look-card .btn-primary,
 body.leriez-live-xmas-2026 .header-book-btn,
 body.leriez-live-xmas-2026 .products-section li.product {
   --xmas-beam: 0deg;
@@ -331,7 +534,7 @@ body.leriez-live-xmas-2026 .products-section li.product {
 
 body.leriez-live-xmas-2026 .xmas-beam::before,
 body.leriez-live-xmas-2026 .hero-actions .btn-primary::before,
-body.leriez-live-xmas-2026 .hero-wig-tag .btn-primary::before,
+body.leriez-live-xmas-2026 .hero-look-card .btn-primary::before,
 body.leriez-live-xmas-2026 .header-book-btn::before,
 body.leriez-live-xmas-2026 .products-section li.product::after {
   content: "";
@@ -370,20 +573,29 @@ body.leriez-live-xmas-2026 .products-section li.product::after {
 @media (prefers-reduced-motion: reduce) {
   body.leriez-live-xmas-2026 .xmas-beam::before,
   body.leriez-live-xmas-2026 .hero-actions .btn-primary::before,
-  body.leriez-live-xmas-2026 .hero-wig-tag .btn-primary::before,
+  body.leriez-live-xmas-2026 .hero-look-card .btn-primary::before,
   body.leriez-live-xmas-2026 .header-book-btn::before,
   body.leriez-live-xmas-2026 .products-section li.product::after,
   body.leriez-live-xmas-2026 .hero-content::before,
   body.leriez-live-xmas-2026 .xmas-gold-dust::before,
-  body.leriez-live-xmas-2026 .xmas-gold-dust::after {
+  body.leriez-live-xmas-2026 .xmas-gold-dust::after,
+  body.leriez-live-xmas-2026 .xmas-fairy-lights .xmas-bulbs circle,
+  body.leriez-live-xmas-2026 .hero-slide.is-active img,
+  body.leriez-live-xmas-2026 .hero-look-pills button.is-running::after {
     animation: none;
+  }
+  body.leriez-live-xmas-2026 .hero-slide {
+    transition: none;
+  }
+  body.leriez-live-xmas-2026 .hero-slide img {
+    transform: none;
   }
 }
 
 @media (max-width: 900px) {
   body.leriez-live-xmas-2026 .hero-main {
-    height: min(68vh, 520px);
-    min-height: 400px;
+    height: auto !important;
+    min-height: 0;
     align-items: flex-end;
   }
   body.leriez-live-xmas-2026 .hero-content {
@@ -437,26 +649,95 @@ body.leriez-live-xmas-2026 .products-section li.product::after {
 
 @media (max-width: 767px) {
   body.leriez-live-xmas-2026 .hero-main {
-    height: min(78vh, 640px);
-    min-height: 520px;
-    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    height: auto !important;
+    min-height: 0 !important;
+    align-items: stretch !important;
+    overflow: visible;
+    margin: 8px 12px 0;
+    background: transparent;
+    grid-template-columns: none;
+  }
+  body.leriez-live-xmas-2026 .hero-photo,
+  body.leriez-live-xmas-2026 .hero-main > .xmas-gold-dust,
+  body.leriez-live-xmas-2026 .xmas-fairy-lights,
+  body.leriez-live-xmas-2026 .hero-content {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  body.leriez-live-xmas-2026 .hero-main::before {
+    display: none;
+  }
+  body.leriez-live-xmas-2026 .xmas-fairy-lights {
+    inset: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    max-height: min(70vh, 620px);
+  }
+  body.leriez-live-xmas-2026 .hero-photo {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    max-height: min(70vh, 620px);
+    border-radius: 20px;
+    overflow: hidden;
+    background: #22070d;
   }
   body.leriez-live-xmas-2026 .hero-photo img,
   body.leriez-live-xmas-2026 .hero-slide img {
-    object-position: center 20% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+  body.leriez-live-xmas-2026 .hero-slide img {
+    transform-origin: center center;
   }
   body.leriez-live-xmas-2026 .hero-photo::after,
   body.leriez-live-xmas-2026 .hero-photo.is-dark-slide::after {
     background: linear-gradient(
       180deg,
-      rgba(34, 7, 13, 0.08) 0%,
-      rgba(34, 7, 13, 0.12) 38%,
-      rgba(56, 13, 23, 0.55) 68%,
-      #22070d 100%
+      transparent 62%,
+      rgba(34, 7, 13, 0.22) 100%
     ) !important;
   }
   body.leriez-live-xmas-2026 .hero-main::after {
     display: none;
+  }
+  body.leriez-live-xmas-2026 .hero-content {
+    max-width: 100%;
+    padding: 16px 6px 8px;
+  }
+  body.leriez-live-xmas-2026 .hero-content::before {
+    display: none;
+  }
+  body.leriez-live-xmas-2026 .hero-content h1 {
+    color: #211715 !important;
+  }
+  body.leriez-live-xmas-2026 .hero-content > p {
+    color: #6b5348 !important;
+    text-shadow: none;
+    max-width: none;
+  }
+  body.leriez-live-xmas-2026 .hero-look-card {
+    max-width: none;
+  }
+  body.leriez-live-xmas-2026 .hero-trust-chip {
+    display: flex !important;
+    font-size: 0.72rem;
+    border-radius: 14px;
+    margin-top: 8px;
+  }
+  body.leriez-live-xmas-2026 .xmas-gold-dust {
+    inset: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    max-height: min(70vh, 620px);
+    border-radius: 20px;
   }
 }
 
@@ -645,8 +926,14 @@ body.leriez-live-xmas-2026 .membership-card .xmas-moment picture {
   display: block;
   border-radius: 22px;
   overflow: hidden;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 16 / 9;
+  background: #22070d;
   box-shadow: 0 12px 28px rgba(110, 20, 35, 0.12);
+}
+
+body.leriez-live-xmas-2026 .membership-card .xmas-moment img {
+  object-fit: contain;
+  object-position: center;
 }
 
 body.leriez-live-xmas-2026 .membership-card .xmas-moment figcaption {

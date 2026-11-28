@@ -45,7 +45,7 @@
       <div class="header-actions">
         <a href="https://leriezplace.com/#rewards" class="header-member"><span>♡</span><span>Rewards</span></a>
         <a class="icon-btn" href="https://leriezplace.com/cart/" aria-label="Cart"><svg class="icon-bag" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 8.2h11.2l-.85 11.2H7.25L6.4 8.2z"/><path d="M9.2 8.2V7.1a2.8 2.8 0 015.6 0v1.1"/></svg></a>
-        <a href="#booking" class="btn btn-primary header-book-btn">Book</a>
+        <a href="#book" class="btn btn-primary header-book-btn">Book</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open menu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -53,12 +53,17 @@
 
   <section class="hero hero--full">
     <div class="hero-layout">
-      <div class="hero-main">
+      <div class="hero-main" data-lookbook>
         <div class="hero-photo is-dark-slide">
-          <picture class="hero-slide is-active">
+          <picture class="hero-slide is-active"
+            data-look-title="24″ Bone-Straight HD Lace Unit"
+            data-look-spec="Look 01 · The Santa Reveal · Glossy bone-straight · HD lace"
+            data-look-price="₦320,000.00"
+            data-look-view="https://leriezplace.com/product-category/hair/">
+            <source media="(max-width: 767px)" srcset="assets/hero/hero-1-mobile.jpg" width="768" height="1024" />
             <img
-              src="assets/hero/santa-curvy-wig.jpg"
-              alt="Santa admiring a curvy woman in a sculpted luxury HD lace wig"
+              src="assets/hero/hero-1.jpg"
+              alt="Santa admiring a curvy woman in a wine satin dress and a glossy 24 inch bone-straight HD lace wig"
               width="1920"
               height="1080"
               fetchpriority="high"
@@ -66,19 +71,125 @@
               decoding="async"
             />
           </picture>
+          <picture class="hero-slide"
+            data-look-title="Holiday Glamour Wave Set"
+            data-look-spec="Look 02 · December Night Out · Burgundy waves, body wave &amp; sleek closures"
+            data-look-price="₦420,000.00"
+            data-look-view="https://leriezplace.com/product-category/hair/">
+            <source media="(max-width: 767px)" srcset="assets/hero/hero-2-mobile.jpg" width="768" height="1024" />
+            <img
+              src="assets/hero/hero-2.jpg"
+              alt="Three curvy friends getting ready at a gold-lit vanity in burgundy glamour waves, bouncy body waves, and sleek closures"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <picture class="hero-slide"
+            data-look-title="18″ Warm Blonde Donor Bouncy Frontal"
+            data-look-spec="Look 03 · The Studio Melt · 18″ donor bouncy · HD frontal"
+            data-look-price="₦292,000.00"
+            data-look-view="https://leriezplace.com/product/single-donor-two-toned-bouncy-100g/">
+            <source media="(max-width: 767px)" srcset="assets/hero/hero-3-mobile.jpg" width="768" height="1024" />
+            <img
+              src="assets/hero/hero-3.jpg"
+              alt="Stylist perfecting an HD lace hairline on a curvy client in an 18 inch warm blonde donor bouncy frontal"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <picture class="hero-slide"
+            data-look-title="Deep-Wave &amp; Espresso Layered Gift Set"
+            data-look-spec="Look 04 · Unwrapping Luxury · Deep-wave curls &amp; espresso layers · Gift-wrap ready"
+            data-look-price="₦200,000.00"
+            data-look-view="https://leriezplace.com/product/funmi-single-donor-bouncy-12-100g/">
+            <source media="(max-width: 767px)" srcset="assets/hero/hero-4-mobile.jpg" width="768" height="1024" />
+            <img
+              src="assets/hero/hero-4.jpg"
+              alt="Two curvy women in deep-wave curls and espresso layers unwrapping a velvet Leriez Place wig gift box"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <picture class="hero-slide"
+            data-look-title="10″ Bonestraight 5×5 HD Lace Closure"
+            data-look-spec="Look 05 · Holiday Lounge · 10″ bonestraight · 5×5 HD lace"
+            data-look-price="₦100,000.00"
+            data-look-view="https://leriezplace.com/product/10-bonestraight-55-hd-lace-closure/">
+            <source media="(max-width: 767px)" srcset="assets/hero/hero-5-mobile.jpg" width="768" height="1024" />
+            <img
+              src="assets/hero/hero-5.jpg"
+              alt="Curvy woman in a holiday lounge wearing a sleek 10 inch bonestraight 5x5 HD lace closure"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <picture class="hero-slide"
+            data-look-title="Two-Toned Single Donor Bouncy 6×6"
+            data-look-spec="Look 06 · December Party · Two-toned bouncy · 6×6 HD lace"
+            data-look-price="₦277,600.00"
+            data-look-view="https://leriezplace.com/product/two-toned-single-donor-bouncy-closure-66/">
+            <source media="(max-width: 767px)" srcset="assets/hero/hero-6-mobile.jpg" width="768" height="1024" />
+            <img
+              src="assets/hero/hero-6.jpg"
+              alt="Curvy woman at a Christmas party wearing a two-toned honey and espresso donor bouncy wig"
+              width="1920"
+              height="1080"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
         </div>
         <div class="xmas-gold-dust" aria-hidden="true"></div>
+        <svg class="xmas-fairy-lights" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="xmas-bulb-glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="1.6" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <path fill="none" stroke="#6a4e22" stroke-width="3.2" opacity=".28" d="M28 26h1144"/>
+          <path fill="none" stroke="#C9A35E" stroke-width="1.35" d="M28 22c90 12 150-12 236 4 86 16 148-12 232 4 84 14 150-10 228 6 78 14 150-10 220 4 52 10 140-6 228 8"/>
+          <path fill="none" stroke="#C9A35E" stroke-width="1.2" opacity=".88" d="M28 22c-5 68-8 128-3 214"/>
+          <path fill="none" stroke="#C9A35E" stroke-width="1.2" opacity=".88" d="M1172 22c5 68 8 128 3 214"/>
+          <g fill="#143628" opacity=".5">
+            <path d="M110 16l7 14h-14z"/><path d="M310 14l7 14h-14z"/><path d="M530 16l7 14h-14z"/><path d="M760 14l7 14h-14z"/><path d="M980 16l7 14h-14z"/>
+          </g>
+          <g class="xmas-bulbs" fill="#F5E1B5" filter="url(#xmas-bulb-glow)">
+            <circle cx="52" cy="28" r="3.1"/><circle cx="148" cy="20" r="2.6"/><circle cx="248" cy="32" r="3.2"/><circle cx="352" cy="18" r="2.7"/>
+            <circle cx="456" cy="30" r="3.1"/><circle cx="568" cy="20" r="2.8"/><circle cx="676" cy="32" r="3.2"/><circle cx="784" cy="18" r="2.6"/>
+            <circle cx="892" cy="30" r="3.1"/><circle cx="1004" cy="22" r="2.7"/><circle cx="1116" cy="30" r="3.2"/>
+            <circle cx="24" cy="86" r="2.5"/><circle cx="32" cy="148" r="2.8"/><circle cx="28" cy="210" r="2.4"/>
+            <circle cx="1176" cy="86" r="2.5"/><circle cx="1168" cy="148" r="2.8"/><circle cx="1172" cy="210" r="2.4"/>
+          </g>
+        </svg>
         <div class="hero-content">
           <span class="hero-badge">✦ THE CHRISTMAS EDIT 2026</span>
           <h1>Make Your Entrance Loud This <em>December</em></h1>
           <p>Curated donor units, festive gift wrapping all wrapped and ready for December.</p>
-          <aside class="hero-wig-tag">
-            <p class="hero-wig-tag__kicker">The look on her</p>
-            <p class="hero-wig-tag__name">24″ Honey-Amber &amp; Espresso Donor Bouncy Wig</p>
-            <p class="hero-wig-tag__meta">HD Lace · Gift-Wrap Ready</p>
-            <div class="hero-wig-tag__actions">
-              <a class="btn btn-primary" href="https://leriezplace.com/product-category/hair/">Shop This Unit</a>
-              <a class="btn btn-outline" href="#booking">Book This Install</a>
+          <div class="hero-look-pills" role="tablist" aria-label="Christmas lookbook slides">
+            <button type="button" role="tab" data-look-pill aria-selected="true" tabindex="0">01</button>
+            <button type="button" role="tab" data-look-pill aria-selected="false" tabindex="-1">02</button>
+            <button type="button" role="tab" data-look-pill aria-selected="false" tabindex="-1">03</button>
+            <button type="button" role="tab" data-look-pill aria-selected="false" tabindex="-1">04</button>
+            <button type="button" role="tab" data-look-pill aria-selected="false" tabindex="-1">05</button>
+            <button type="button" role="tab" data-look-pill aria-selected="false" tabindex="-1">06</button>
+          </div>
+          <aside class="hero-look-card" id="hero-look-card">
+            <p class="hero-look-card__kicker">Featured in this look</p>
+            <p class="hero-look-card__title" data-look-title>24″ Bone-Straight HD Lace Unit</p>
+            <p class="hero-look-card__spec" data-look-spec>Look 01 · The Santa Reveal · Glossy bone-straight · HD lace</p>
+            <p class="hero-look-card__price" data-look-price>₦320,000.00</p>
+            <div class="hero-look-card__actions">
+              <a class="btn btn-outline" data-look-view href="https://leriezplace.com/product-category/hair/">View Unit</a>
+              <a class="btn btn-primary" data-look-book href="#book">Book This Look</a>
             </div>
           </aside>
           <div class="hero-trust-chip"><strong>★ 4.9</strong> Verified reviews · Ships UK, USA, Europe &amp; Africa</div>
@@ -88,14 +199,15 @@
   </section>
 
   <section class="circle-shortcuts" aria-label="Shop shortcuts">
+    <p class="circle-eyebrow">✦ DISCOVER LERIEZ PLACE ✦</p>
     <div class="circle-row">
-      <a class="circle-link" href="https://leriezplace.com/shop/"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/shop.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">All</span></a>
-      <a class="circle-link" href="https://leriezplace.com/product-category/hair/"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/hair.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Hair</span></a>
-      <a class="circle-link" href="https://leriezplace.com/product-category/beauty/"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/beauty.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Beauty</span></a>
-      <a class="circle-link" href="https://leriezplace.com/product-category/lashes/"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/lashes.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Lashes</span></a>
-      <a class="circle-link" href="https://leriezplace.com/product-category/lipgloss/"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/lipgloss.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Lipgloss</span></a>
-      <a class="circle-link" href="https://leriezplace.com/product-category/tools/"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/tools.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Tools</span></a>
-      <a class="circle-link" href="#booking"><span class="circle-icon"><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/book.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Book</span></a>
+      <a class="circle-link" href="https://leriezplace.com/shop/"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/shop.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">All</span></a>
+      <a class="circle-link" href="https://leriezplace.com/product-category/hair/"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/hair.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Hair</span></a>
+      <a class="circle-link" href="https://leriezplace.com/product-category/beauty/"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/beauty.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Beauty</span></a>
+      <a class="circle-link" href="https://leriezplace.com/product-category/lashes/"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/lashes.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Lashes</span></a>
+      <a class="circle-link" href="https://leriezplace.com/product-category/lipgloss/"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/lipgloss.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Lipgloss</span></a>
+      <a class="circle-link" href="https://leriezplace.com/product-category/tools/"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/tools.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Tools</span></a>
+      <a class="circle-link" href="#book"><span class="circle-icon"><svg class="circle-bow" viewBox="0 0 24 14" width="22" height="13" aria-hidden="true"><path fill="#6E1423" d="M12 13C8 9.5 3.2 8.2 2.2 5.4 1.4 3.2 3.1 1.8 5.1 2.6c2 .8 4.2 3 6.9 5.4 2.7-2.4 4.9-4.6 6.9-5.4 2-.8 3.7.6 2.9 2.8C20.8 8.2 16 9.5 12 13z"/><path fill="#C9A35E" d="M11.2 5.2h1.6v8.2h-1.6z"/></svg><img src="https://leriezplace.com/wp-content/themes/leriez-place-theme/assets/circles/book.jpg" alt="" width="96" height="96" loading="lazy" decoding="async" /></span><span class="circle-label">Book</span></a>
     </div>
   </section>
 
@@ -113,7 +225,7 @@
       </div>
       <figure class="xmas-moment">
         <picture>
-          <img src="assets/holiday/wig-gift-box.jpg" alt="Open velvet gift box revealing a styled HD lace wig on satin tissue with a gold ribbon" width="720" height="900" loading="lazy" decoding="async" />
+          <img src="assets/holiday/wig-gift-box.jpg" alt="Wide Christmas scene of Santa and a client with an open velvet gift box revealing a styled HD lace wig" width="1920" height="1080" loading="lazy" decoding="async" />
         </picture>
         <figcaption>Complimentary festive gift wrap on selected units.</figcaption>
       </figure>
@@ -221,13 +333,14 @@
     </div>
   </section>
 
-  <section class="booking-cta" id="booking">
+  <section class="booking-cta" id="book">
     <div class="container booking-layout">
       <div>
         <p class="section-label">Holiday concierge</p>
         <h2 class="section-title">Book Your Christmas Install <span class="xmas-slot-pill">Limited December slots</span></h2>
         <p class="section-sub">Live holiday styling and custom fittings in Minna. Walk-in space available — professional installs, consultations, and finishing.</p>
-        <a class="btn btn-primary" href="https://wa.me/2347049889936" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <p class="book-look-summary">Selected look: <strong data-book-unit>24″ Bone-Straight HD Lace Unit</strong> · <span data-book-price>₦320,000.00</span></p>
+        <a class="btn btn-primary" data-book-wa href="https://wa.me/2347049889936?text=Hi%20Leriez%20Place!%20I%20want%20to%20book%20this%20Christmas%20look%3A%2024%E2%80%B3%20Bone-Straight%20HD%20Lace%20Unit%20(%E2%82%A6320%2C000.00)." target="_blank" rel="noopener">Book on WhatsApp</a>
       </div>
       <figure class="booking-image xmas-moment xmas-moment--install">
         <picture>
@@ -272,11 +385,12 @@
   <nav class="mobile-bottom-nav" aria-label="Quick mobile navigation">
     <a class="mobile-bottom-nav__item" href="https://leriezplace.com/"><span>⌂</span><small>Home</small></a>
     <a class="mobile-bottom-nav__item" href="https://leriezplace.com/shop/"><span>✦</span><small>Shop</small></a>
-    <a class="mobile-bottom-nav__item" href="#booking"><span>✂</span><small>Book</small></a>
+    <a class="mobile-bottom-nav__item" href="#book"><span>✂</span><small>Book</small></a>
     <a class="mobile-bottom-nav__item" href="https://wa.me/2347049889936"><span>💬</span><small>Chat</small></a>
     <a class="mobile-bottom-nav__item" href="https://leriezplace.com/cart/"><span aria-hidden="true"><svg class="icon-bag" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 8.2h11.2l-.85 11.2H7.25L6.4 8.2z"/><path d="M9.2 8.2V7.1a2.8 2.8 0 015.6 0v1.1"/></svg></span><small>Cart</small></a>
   </nav>
 
   <script src="../leriez-place-theme/assets/js/mobile-nav.js"></script>
+  <script src="assets/js/lookbook.js"></script>
 </body>
 </html>
