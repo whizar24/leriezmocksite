@@ -14,6 +14,43 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+	<defs>
+		<linearGradient id="xmas-satin" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#c43248"/>
+			<stop offset="0.16" stop-color="#f8e4e6"/>
+			<stop offset="0.34" stop-color="#8f1a2e"/>
+			<stop offset="0.55" stop-color="#4c0d18"/>
+			<stop offset="0.74" stop-color="#a12338"/>
+			<stop offset="1" stop-color="#6e1423"/>
+		</linearGradient>
+		<linearGradient id="xmas-satin-tail" x1="0" y1="0" x2="0.15" y2="1">
+			<stop offset="0" stop-color="#f4d5d8"/>
+			<stop offset="0.14" stop-color="#9c2034"/>
+			<stop offset="0.48" stop-color="#6e1423"/>
+			<stop offset="1" stop-color="#3a0b13"/>
+		</linearGradient>
+		<linearGradient id="xmas-ribbon-gold" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#fbf3dc"/>
+			<stop offset="0.45" stop-color="#c9a35e"/>
+			<stop offset="1" stop-color="#7d5b2c"/>
+		</linearGradient>
+		<symbol id="xmas-ribbon" viewBox="0 0 160 96">
+			<path fill="url(#xmas-satin-tail)" stroke="url(#xmas-ribbon-gold)" stroke-width="1.7" stroke-linejoin="round" d="M74 36C60 50 44 64 28 76l11 5-18 9c22-12 40-28 55-46z"/>
+			<path fill="url(#xmas-satin-tail)" stroke="url(#xmas-ribbon-gold)" stroke-width="1.7" stroke-linejoin="round" d="M86 36c14 14 30 28 46 40l-11 5 18 9c-22-12-40-28-55-46z"/>
+			<path fill="url(#xmas-satin)" fill-rule="evenodd" stroke="url(#xmas-ribbon-gold)" stroke-width="1.35" d="M78 33C70 18 46 5 26 12 10 17 6 33 18 41c13 9 40 5 60-6-12 7-38 9-50 2-7-5-5-16 6-20 14-6 34 4 44 16z"/>
+			<path fill="url(#xmas-satin)" fill-rule="evenodd" stroke="url(#xmas-ribbon-gold)" stroke-width="1.35" d="M82 33c8-15 32-28 52-21 16 5 20 21 8 29-13 9-40 5-60-6 12 7 38 9 50 2 7-5 5-16-6-20-14-6-34 4-44 16z"/>
+			<path fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.15" stroke-linecap="round" d="M68 27C54 18 36 16 26 23"/>
+			<path fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.15" stroke-linecap="round" d="M92 27c14-9 32-11 42-4"/>
+			<path fill="none" stroke="rgba(62,10,18,.45)" stroke-width="1" stroke-linecap="round" d="M64 34C50 30 34 30 24 35"/>
+			<path fill="none" stroke="rgba(62,10,18,.45)" stroke-width="1" stroke-linecap="round" d="M96 34c14-4 30-4 40 1"/>
+			<ellipse cx="80" cy="33" rx="10" ry="7.2" fill="url(#xmas-ribbon-gold)"/>
+			<ellipse cx="80" cy="33" rx="7.2" ry="5.1" fill="url(#xmas-satin)"/>
+			<ellipse cx="77.4" cy="31.2" rx="2.6" ry="1.35" fill="#fff" opacity=".55"/>
+		</symbol>
+	</defs>
+</svg>
+
 <div class="trust-bar">
 	<div class="trust-bar-inner">
 		<span class="trust-item">
@@ -34,12 +71,6 @@
 		</span>
 	</div>
 </div>
-
-<?php if ( leriez_place_show_sale_banner() ) : ?>
-	<div class="announcement">
-		<?php echo esc_html( get_theme_mod( 'leriez_sale_banner_text', 'Seasonal sale — up to 30% off selected wigs · Walk-in appointments available' ) ); ?>
-	</div>
-<?php endif; ?>
 
 <header class="site-header">
 	<div class="header-inner">
